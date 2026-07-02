@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Affordable Homes - HouseHunt</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f5f7fb;
+        }
+
+        .header {
+            background: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .header h1 {
+            margin: 0;
+            color: #38bdf8;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .back {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .back a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>💰 Affordable Homes</h1>
+        <p>Budget friendly properties for everyone</p>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Starter Home</h2>
+            <p>📍 Guntur</p>
+            <p class="price">₹25 Lakhs</p>
+            <p>Perfect for small families & first home buyers.</p>
+        </div>
+
+        <div class="card">
+            <h2>Budget Apartment</h2>
+            <p>📍 Vijayawada</p>
+            <p class="price">₹35 Lakhs</p>
+            <p>Good location with basic amenities.</p>
+        </div>
+
+        <div class="card">
+            <h2>Compact House</h2>
+            <p>📍 Vizag</p>
+            <p class="price">₹40 Lakhs</p>
+            <p>Near schools, transport & markets.</p>
+        </div>
+
+    </div>
+
+    <div class="back">
+        <a href="/">⬅ Back to Home</a>
+    </div>
+
+</body>
+
+</html>

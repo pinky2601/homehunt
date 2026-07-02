@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Property - HouseHunt</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: green;
+            color: white;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>🏠 Buy Property</h2>
+
+        <form action="/buy" method="POST">
+
+            <input type="text" name="name" placeholder="Enter Your Name" required>
+
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+
+            <textarea name="address" placeholder="Address"></textarea>
+
+            <button type="submit">Confirm Purchase</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

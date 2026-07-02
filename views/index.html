@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>HouseHunt</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f5f7fb;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 40px;
+            background: #1e293b;
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #38bdf8, #1e293b);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            background: white;
+            color: #1e293b;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        /* CARDS */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card a {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <h2>🏠 HouseHunt</h2>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/search">Search</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/login">login</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Find Your Dream Home 🏡</h1>
+        <p>Verified • Affordable • Best Locations</p>
+        <button class="btn" onclick="window.location.href='/search'">Search Properties</button>
+    </div>
+
+    <!-- CARDS -->
+    <div class="cards">
+
+        <div class="card">
+            <a href="/verified">
+                <h3>✔ Verified Homes</h3>
+                <p>Safe & trusted properties</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="/locations">
+                <h3>📍 Best Locations</h3>
+                <p>Prime city houses</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <a href="/affordable">
+                <h3>💰 Affordable Homes</h3>
+                <p>Budget friendly houses</p>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

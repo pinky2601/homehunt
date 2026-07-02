@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Best Locations - HouseHunt</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f5f7fb;
+        }
+
+        .header {
+            background: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .header h1 {
+            margin: 0;
+            color: #38bdf8;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .back {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .back a {
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>📍 Best Locations</h1>
+        <p>Premium properties in top cities</p>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Luxury Apartment</h2>
+            <p>📍 Hyderabad - Gachibowli</p>
+            <p class="price">₹85 Lakhs</p>
+            <p>Near IT hubs, schools & metro access.</p>
+        </div>
+
+        <div class="card">
+            <h2>Modern Flat</h2>
+            <p>📍 Bangalore - Whitefield</p>
+            <p class="price">₹1.1 Cr</p>
+            <p>Tech city prime location with amenities.</p>
+        </div>
+
+        <div class="card">
+            <h2>Sea View Home</h2>
+            <p>📍 Chennai - ECR</p>
+            <p class="price">₹1.3 Cr</p>
+            <p>Beautiful sea view and peaceful area.</p>
+        </div>
+
+    </div>
+
+    <div class="back">
+        <a href="/">⬅ Back to Home</a>
+    </div>
+
+</body>
+
+</html>
